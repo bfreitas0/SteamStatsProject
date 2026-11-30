@@ -1,2 +1,10 @@
-# SteamStatsProject
-The purpose of this project is to investigate whether free-to-play games tend to attract more players than paid video games. Understanding the differences between the two can provide valuable information into how a game’s pricing model may relate to its popularity.
+## Dataset
+
+This project uses the Steam Games Dataset from Kaggle.
+
+Download:
+https://www.kaggle.com/datasets/fronkongames/steam-games-dataset
+
+Place the downloaded CSV inside the Data directory as:
+
+Data/games.csv
